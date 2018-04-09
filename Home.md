@@ -40,8 +40,7 @@ Alternatively, the source can be retrieved from the development page on github (
 The software graphical user interface GUI can be started by executing the following lines:
 
 > import grapa
-
-> grapa.grapa()
+grapa.grapa()
 
 Grapa can also be used in scripts. Just above the console, a checkbox "Commands in console" should help you to get started.
 
