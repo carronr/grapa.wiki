@@ -34,17 +34,20 @@ The supported image form* ats are the one supported by the savefig function of m
 There are several options to install grapa. The easiest is certainly:
 
 > pip install grapa
+
 Alternatively, the source can be retrieved from the development page on github (https://github.com/carronr/grapa). Download the latest release and place its content in a folder named “grapa” somewhere on your hard drive, and can be run with your favorite python distribution.
 
 The software graphical user interface GUI can be started by executing the following lines:
 
 > import grapa
 > grapa.grapa()
+
 Grapa can also be used in scripts. Just above the console, a checkbox "Commands in console" should help you to get started.
 
 Grapa was developed using python 3.4 and matplotlib 1.5, and should be compatible with more recent versions.
 
 # More questions?
+
 See manual.pdf in folder /manual
 
 Author: Romain Carron (Empa, Laboratory for Thin Films and Photovoltaics)
