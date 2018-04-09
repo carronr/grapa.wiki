@@ -1,6 +1,8 @@
 # Grapa
 DOI: 10.5281/zenodo.1164571
 
+![](https://github.com/carronr/grapa/blob/master/manual/graphics/printscreen_whatswhat.png)
+
 # Description
 
 Grapa is a python package providing a graphical interface and the underlying code dedicated to the visualization, analysis and presentation of scientific data, with a focus on photovoltaic research.
