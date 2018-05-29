@@ -39,7 +39,8 @@ There are several options to install grapa. The easiest is certainly:
 
 Alternatively, the source can be retrieved from the development page on github (https://github.com/carronr/grapa). Download the latest release and place its content in a folder named “grapa” somewhere on your hard drive, and can be run with your favorite python distribution.
 
-The software graphical user interface GUI can be started by executing the following lines:
+The software graphical user interface GUI can be started by executing the file GUI.py.
+Alternatively you may also execute the following lines:
 
 > import grapa<br>
 > grapa.grapa()
